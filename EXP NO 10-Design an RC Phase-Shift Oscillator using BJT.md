@@ -8,10 +8,6 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
-
-## output graph sheet
-
-## calculation
-
-## result
+<img width="843" height="1280" alt="WhatsApp Image 2026-12-16 at 7 24 00 PM" src="https://github.com/user-attachments/assets/dc532d01-e379-41e4-b0d8-3e82e9279fb8" />
+<img width="739" height="1280" alt="WhatsApp Image 2026-12-16 at 7 24 20 PM" src="https://github.com/user-attachments/assets/91bf8ff4-9b33-47bb-9b0e-76123066b15c" />
+<img width="1600" height="913" alt="WhatsApp Image 2026-12-16 at 7 24 44 PM" src="https://github.com/user-attachments/assets/7795a017-e3ad-4e7e-a85b-d2a7a45f2afe" />
