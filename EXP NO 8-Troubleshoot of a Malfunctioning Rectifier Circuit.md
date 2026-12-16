@@ -5,9 +5,7 @@
 <img width="661" height="592" alt="image" src="https://github.com/user-attachments/assets/e09e8377-c841-434f-a6e6-27394cb075ce" />
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
+<img width="741" height="1280" alt="WhatsApp Image 2026-12-16 at 7 10 41 PM" src="https://github.com/user-attachments/assets/f4e1f728-a2ef-47bc-b6f5-b85fa1af0d17" />
+<img width="811" height="1280" alt="WhatsApp Image 2026-12-16 at 7 11 17 PM" src="https://github.com/user-attachments/assets/2de1981a-4d6c-4b81-bda0-504edb83605d" />
+<img width="831" height="1280" alt="WhatsApp Image 2026-12-16 at 7 11 55 PM" src="https://github.com/user-attachments/assets/e87f69b2-7820-4530-8651-2ec1d567a87e" />
 
-## tabulation
-
-## attach graph sheet
-
-## result
