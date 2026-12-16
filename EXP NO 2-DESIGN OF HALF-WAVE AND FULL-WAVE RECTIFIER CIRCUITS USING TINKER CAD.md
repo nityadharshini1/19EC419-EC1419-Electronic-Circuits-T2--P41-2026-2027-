@@ -7,10 +7,16 @@
 <img width="613" height="121" alt="image" src="https://github.com/user-attachments/assets/676c5397-3c7c-4985-b376-2d3dbd73b1d9" />
 
 
-## tinker cad circuit diagram
+<img width="1033" height="1280" alt="WhatsApp Image 2026-12-16 at 10 50 58 AM" src="https://github.com/user-attachments/assets/db185611-38cc-4397-ab83-d24a2e1044bb" />
+<img width="1071" height="1280" alt="WhatsApp Image 2026-12-16 at 10 51 42 AM" src="https://github.com/user-attachments/assets/cc4569b7-fc93-43bf-bf78-054948e02f47" />
+<img width="878" height="1280" alt="WhatsApp Image 2026-12-16 at 10 52 02 AM" src="https://github.com/user-attachments/assets/d706903b-c22a-4daa-b731-67c1037dd93e" />
+<img width="810" height="1280" alt="WhatsApp Image 2026-12-16 at 10 52 20 AM" src="https://github.com/user-attachments/assets/80087bd8-439b-43b3-9d1f-fb595603951d" />
 
-## ripple factor calculation
+<img width="981" height="1145" alt="WhatsApp Image 2026-12-16 at 10 52 37 AM" src="https://github.com/user-attachments/assets/93dd87d5-a8bf-48c4-aff8-94cc635d8e6e" />
+<img width="1046" height="1280" alt="WhatsApp Image 2026-12-16 at 10 53 07 AM" src="https://github.com/user-attachments/assets/c889dbc2-2c8d-4161-b4a3-1755c3e05807" />
+<img width="1080" height="1200" alt="WhatsApp Image 2026-12-16 at 10 53 24 AM" src="https://github.com/user-attachments/assets/af8beeac-9bd8-4965-b7d1-0f59b72049c1" />
+<img width="1080" height="1237" alt="WhatsApp Image 2026-12-16 at 10 53 34 AM" src="https://github.com/user-attachments/assets/db8e5e4b-fd47-4fcc-a1c7-0e0c7d1a5be4" />
 
-## output graph
+<img width="1080" height="1253" alt="WhatsApp Image 2026-12-16 at 10 53 47 AM" src="https://github.com/user-attachments/assets/1a2dd6bc-422a-4080-bf0f-59ec6990f1e6" />
 
-## result
+
