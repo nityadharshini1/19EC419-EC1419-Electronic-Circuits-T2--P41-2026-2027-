@@ -6,9 +6,7 @@
 <img width="725" height="297" alt="image" src="https://github.com/user-attachments/assets/43fa7cc6-9fe7-4d04-ae7c-2b330fde5048" />
 <img width="657" height="237" alt="image" src="https://github.com/user-attachments/assets/a0ed600c-09a4-4e95-abce-8df086ebec6b" />
 
+<img width="1056" height="1600" alt="WhatsApp Image 2026-12-16 at 7 15 22 PM" src="https://github.com/user-attachments/assets/f23a9380-b973-45cd-8ba5-c63399a15e16" />
+<img width="780" height="1280" alt="WhatsApp Image 2026-12-16 at 7 16 09 PM" src="https://github.com/user-attachments/assets/20558c73-c747-42a6-9f35-84e2aadb4fa5" />
+<img width="1599" height="775" alt="WhatsApp Image 2026-12-16 at 7 16 33 PM" src="https://github.com/user-attachments/assets/5c8bc421-e39b-4aad-9710-71006659d8ff" />
 
-## Tabulation
-
-## attach semilog graph
-
-## result
