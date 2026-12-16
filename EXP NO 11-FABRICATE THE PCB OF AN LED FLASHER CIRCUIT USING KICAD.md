@@ -5,9 +5,6 @@
 <img width="683" height="726" alt="image" src="https://github.com/user-attachments/assets/aecf0fc7-2ee6-4bef-adcd-432ff0f405b1" />
 <img width="635" height="122" alt="image" src="https://github.com/user-attachments/assets/f0c22cf2-9ee5-459a-91cb-8538411b8ffc" />
 
+<img width="930" height="1280" alt="WhatsApp Image 2026-12-16 at 7 37 59 PM" src="https://github.com/user-attachments/assets/77338a82-b1f5-4c26-81c6-9296fcaba5b8" />
+<img width="1600" height="1011" alt="WhatsApp Image 2026-12-16 at 7 38 27 PM" src="https://github.com/user-attachments/assets/ffde2e53-ebba-4148-8541-1c368d33a5b5" />
 
-## Kicad circuit diagram
-
-## PCB 3D view
-
-## result
